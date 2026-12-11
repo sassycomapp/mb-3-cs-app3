@@ -14,3 +14,6 @@ credentials*
 .venv/
 .gbrain/
 .gstack/
+
+# Archive folders stay on the PC only
+archive/
