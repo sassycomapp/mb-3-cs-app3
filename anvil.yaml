@@ -1,4 +1,8 @@
 allow_embedding: false
+dependencies:
+- dep_id: dep_cockzwijeaoze
+  resolution_hints: {app_id: UGGJBAZUZ74XZ7VU, name: m3-custom-theme, package_name: m3}
+  version: {branch: master}
 name: mb-3-cs-app3
 package_name: mb_3_cs_app3
 runtime_options:
